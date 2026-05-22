@@ -269,6 +269,15 @@ pytest
 ruff check .
 ```
 
+## Demo
+
+🎥 [Watch Demo Video](demo/nexusflow_demo.mp4)
+
+```bash
+# Regenerate demo video
+python generate_demo.py
+```
+
 ## License
 
 MIT — see [LICENSE](LICENSE)
